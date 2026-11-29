@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is legacy and no longer maintained.** Development has moved to the [bot-ts/dev](https://github.com/bot-ts/dev) monorepo, under [`apps/framework`](https://github.com/bot-ts/dev/tree/master/apps/framework). Please open issues and pull requests there.
+
 <div align="center">
   <h1> @ghom/bot.ts </h1><p> A Discord bot in TypeScript made with <a href='https://ghom.gitbook.io/bot-ts/'>bot.ts</a> </p>
   <div class="banner">
